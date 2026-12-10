@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Contact</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a class="active" href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section class="info-section" id="contact">
+<h2>Contact Information</h2>
+<p>
+Have a question about your trip?
+We're here to help you plan your next sea adventure.
+</p>
+<p>
+<strong>Email:</strong> hello@oceanlink.example |
+<strong>Phone:</strong> 63+ 967 066 3030
+</p>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
