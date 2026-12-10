@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Destinations</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a class="active" href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section id="destinations">
+<div class="destination-hero">
+<div class="hero-heading">
+<h2>Our destinations</h2>
+<p>Discover the breatching beuty of the philippines.</p>
+</div>
+</div>
+
+<div class="destinations">
+<div class="destination-grid">
+
+<div class="destination-card">
+<img src="https://cdn.sanity.io/images/nxpteyfv/goguides/e795448cde308c144b5f8eead81b52a5b9a5f4e7-1600x1066.jpg" alt="Boracay">
+<span>Boracay</span>
+</div>
+
+<div class="destination-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwCtiqJEl4kJsLt_KlAhVtxAUomGNlzYVGg-X4x7GrTg&s=10" alt="Palawan">
+<span>Palawan</span>
+</div>
+
+<div class="destination-card">
+<img src="https://amoureux-du-monde.com/wp-content/uploads/2026/05/Cebu-2-1-scaled.jpg" alt="Cebu">
+<span>Cebu</span>
+</div>
+
+<div class="destination-card">
+<img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/847138431.jpg?k=77d17c92199264c12c4309bf9a82eaee330172ccc601b24d314933847f22494b&o=" alt="Bohol">
+<span>Bohol</span>
+</div>
+
+<div class="destination-card">
+<img src="https://ocarramedia.com/wp-content/uploads/2026/03/Siargao-Island-Page-Hero-cloud9-surfer-boardwalk-perspective.webp" alt="Siargao">
+<span>Siargao</span>
+</div>
+
+<div class="destination-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLVLzpcukVTahMNywWxn5XqBl-GFZJ8gy-V2k0qXbzA&s=10" alt="Puerto Princesa">
+<span>Puerto Princesa</span>
+</div>
+
+</div>
+</div>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
