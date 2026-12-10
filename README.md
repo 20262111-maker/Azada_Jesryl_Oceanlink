@@ -5,9 +5,13 @@ Explore the Beauty of the Ocean
  Project Information
  
 Project Name: Oceanlink
+
  Student Name: Jesryl Azada
+ 
  Section: IDA3
+ 
  Subject: HUMCOM1
+ 
  Project Type: Final Project
 
  Website Features
