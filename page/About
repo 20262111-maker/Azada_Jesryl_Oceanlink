@@ -3,84 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OceanLink Ferry Booking | Book a Trip</title>
+<title>OceanLink Ferry Booking | About</title>
 <link rel="stylesheet" href="oceanlink.css">
 <script src="oceanlink.js" defer></script>
 </head>
 <body>
 <nav aria-label="Main navigation">
 <a href="ProjectDesignPlan_AZADA.html">HOME</a>
-<a class="active" href="book.html">Book a trip</a>
+<a href="book.html">Book a trip</a>
 <a href="schedule.html">Schedule</a>
 <a href="destinations.html">Destinations</a>
 <a href="rates.html">Rates</a>
-<a href="about.html">About</a>
+<a class="active" href="about.html">About</a>
 <a href="contact.html">Contact</a>
 <a class="login" href="login.html">Login</a>
 </nav>
 <main>
-<section class="split-book" id="book">
-<div class="trip-panel">
-<h2>Trip Details</h2>
-
-<form id="trip-form">
-
-<div class="field">
-<label>📍 From</label>
-<select id="from" required>
-<option value="">Select departure port</option>
-<option>Manila</option>
-<option>Cebu</option>
-<option>Batangas</option>
-<option>Puerto Galera</option>
-</select>
-</div>
-
-<div class="field">
-<label>📍 To</label>
-<select id="to" required>
-<option value="">Select destination port</option>
-<option>Cebu</option>
-<option>Manila</option>
-<option>Batangas</option>
-<option>Puerto Galera</option>
-</select>
-</div>
-
-<div class="field">
-<label>Departure date</label>
-<input id="departure" type="date" required>
-</div>
-
-<div class="field">
-<label>Return Date</label>
-<input id="return" type="date">
-</div>
-
-<div class="field">
-<label>Passengers</label>
-<select id="passengers">
-<option>1 Passenger</option>
-<option>2 Passengers</option>
-<option>3 Passengers</option>
-<option>4 Passengers</option>
-<option>5 Passengers</option>
-</select>
-</div>
-
-<button class="primary" type="submit">
-Find Flights ➜
-</button>
-
-</form>
-</div>
-
-<div class="book-photo">
-<div class="photo-note">
-<h2>Book a Trip</h2>
-<p>Plan your journey with ease.</p>
-</div>
-</div>
+<section class="info-section" id="about">
+<h2>About OceanLink</h2>
+<p>Welcome to OceanLink Cruise Ship, where every journey becomes an unforgettable adventure! We are dedicated to providing safe, comfortable, and enjoyable sea travel for everyone. Our goal is to connect people to beautiful destinations while offering excellent service, relaxing accommodations, and amazing ocean views. Whether you are traveling with family, friends, or loved ones, OceanLink makes every trip special. Experience the beauty of the ocean and create wonderful memories with us.</p>
+<p>OceanLink Cruise Ship - Sail with Comfort, Explore with Adventure!</p>
 </section>
 </main>
 <footer>
@@ -100,6 +42,3 @@ Find Flights ➜
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
-apps-fileview.texmex_20261207.08_p0
-book.html
-Displaying schedule.html.
